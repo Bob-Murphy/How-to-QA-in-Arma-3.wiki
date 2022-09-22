@@ -5,7 +5,7 @@
 This is a semi-structured guide on “How to review a weapon for QA purposes within Arma 3” for testers of mods and can be universally used.
 
 
-This Weapon Review comes in combination with the Asset Test Mission on Malden available at [insert Link]. This mission currently contains two different Fire Ranges with Targets at set distances and hence is usable with every mod.
+This Weapon Review comes in combination with the Asset Test Mission on Malden available [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2866115223). This mission currently contains two different Fire Ranges with Targets at set distances and hence is usable with every mod.
 
 In general, the findings of such checks should be properly reported in a ticket and supplemented with screenshots or short clips. Where exactly the feedback can be given is depending on the developer. It might be on GitHub, GitLab, a custom ticket function or else.<br>
 Make sure that the ticket has an appropriate title which is containing the weapon name and/or the classname of said weapon, ammunition and/or attachment in question as well as the found issue/s.<br>
