@@ -25,7 +25,7 @@ The option “Activate test parameters” sets the following settings to have re
 ```sqf
 player allowDamage false; //disables damage for the player
 [player, 50] spawn BIS_fnc_traceBullets; //enables tracing of 50 bullets
-setViewDistance 2250; //sets viewDistance to 1750m
+setViewDistance 2250; //sets viewDistance to 2250m
 setObjectViewDistance [2250, 200]; //sets ObjectViewDistance to 2250m and shadows to 200m
 ```
 
